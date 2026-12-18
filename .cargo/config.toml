@@ -1,0 +1,7 @@
+[alias]
+xtask = "run --package xtask --"
+
+[target.wasm32-wasip1]
+rustflags = [
+    "-C", "target-feature=-sign-ext,-nontrapping-fptoint,-reference-types,-multivalue,-extended-const,+bulk-memory",
+]

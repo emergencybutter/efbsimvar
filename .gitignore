@@ -1,0 +1,8 @@
+/target/
+/dist/
+/_PackageInt/
+/Packages/
+/PackagesMetadata/
+/efb/node_modules/
+/efb/dist/
+*.log

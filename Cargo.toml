@@ -1,0 +1,15 @@
+[workspace]
+members = ["crates/core", "crates/wasm", "xtask"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Arnaud Cornet"]
+
+[profile.release]
+lto = true
+opt-level = "s"
+codegen-units = 1
+panic = "abort"
